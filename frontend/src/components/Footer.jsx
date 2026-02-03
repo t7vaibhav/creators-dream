@@ -6,33 +6,6 @@ const Footer = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  const footerLinks = {
-    platform: [
-      { name: 'For Creators', href: '#creators' },
-      { name: 'For Brands', href: '#brands' },
-      { name: 'How It Works', href: '#how-it-works' },
-      { name: 'Case Studies', href: '#case-studies' },
-    ],
-    company: [
-      { name: 'About Us', href: '#about' },
-      { name: 'Blog', href: '#blog' },
-      { name: 'Careers', href: '#careers' },
-      { name: 'Contact', href: '#contact' },
-    ],
-    legal: [
-      { name: 'Privacy Policy', href: '#privacy' },
-      { name: 'Terms of Service', href: '#terms' },
-      { name: 'Cookie Policy', href: '#cookies' },
-    ]
-  };
-
-  const socialLinks = [
-    { icon: Instagram, href: 'https://instagram.com', label: 'Instagram', color: 'hover:text-[#E4405F]' },
-    { icon: Youtube, href: 'https://youtube.com', label: 'YouTube', color: 'hover:text-[#FF0000]' },
-    { icon: Linkedin, href: 'https://linkedin.com', label: 'LinkedIn', color: 'hover:text-[#0077B5]' },
-    { icon: Twitter, href: 'https://twitter.com', label: 'Twitter', color: 'hover:text-[#1DA1F2]' },
-  ];
-
   return (
     <footer className="bg-[#0a0a0a] border-t border-[#FFE500]/10 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
@@ -50,21 +23,42 @@ const Footer = () => {
             </p>
             {/* Social Links */}
             <div className="flex items-center gap-4">
-              {socialLinks.map((social) => {
-                const Icon = social.icon;
-                return (
-                  <a
-                    key={social.label}
-                    href={social.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className={`text-[#B8B8B8] ${social.color} transition-colors duration-300`}
-                    aria-label={social.label}
-                  >
-                    <Icon size={24} />
-                  </a>
-                );
-              })}
+              <a
+                href="https://instagram.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#B8B8B8] hover:text-[#E4405F] transition-colors duration-300"
+                aria-label="Instagram"
+              >
+                <Instagram size={24} />
+              </a>
+              <a
+                href="https://youtube.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#B8B8B8] hover:text-[#FF0000] transition-colors duration-300"
+                aria-label="YouTube"
+              >
+                <Youtube size={24} />
+              </a>
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#B8B8B8] hover:text-[#0077B5] transition-colors duration-300"
+                aria-label="LinkedIn"
+              >
+                <Linkedin size={24} />
+              </a>
+              <a
+                href="https://twitter.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#B8B8B8] hover:text-[#1DA1F2] transition-colors duration-300"
+                aria-label="Twitter"
+              >
+                <Twitter size={24} />
+              </a>
             </div>
           </div>
 
@@ -72,16 +66,26 @@ const Footer = () => {
           <div>
             <h3 className="text-white font-bold text-lg mb-4">Platform</h3>
             <ul className="space-y-3">
-              {footerLinks.platform.map((link) => (
-                <li key={link.name}>
-                  <a
-                    href={link.href}
-                    className="text-[#B8B8B8] hover:text-[#FFE500] transition-colors duration-200"
-                  >
-                    {link.name}
-                  </a>
-                </li>
-              ))}
+              <li>
+                <a href="#creators" className="text-[#B8B8B8] hover:text-[#FFE500] transition-colors duration-200">
+                  For Creators
+                </a>
+              </li>
+              <li>
+                <a href="#brands" className="text-[#B8B8B8] hover:text-[#FFE500] transition-colors duration-200">
+                  For Brands
+                </a>
+              </li>
+              <li>
+                <a href="#how-it-works" className="text-[#B8B8B8] hover:text-[#FFE500] transition-colors duration-200">
+                  How It Works
+                </a>
+              </li>
+              <li>
+                <a href="#case-studies" className="text-[#B8B8B8] hover:text-[#FFE500] transition-colors duration-200">
+                  Case Studies
+                </a>
+              </li>
             </ul>
           </div>
 
@@ -89,16 +93,26 @@ const Footer = () => {
           <div>
             <h3 className="text-white font-bold text-lg mb-4">Company</h3>
             <ul className="space-y-3">
-              {footerLinks.company.map((link) => (
-                <li key={link.name}>
-                  <a
-                    href={link.href}
-                    className="text-[#B8B8B8] hover:text-[#FFE500] transition-colors duration-200"
-                  >
-                    {link.name}
-                  </a>
-                </li>
-              ))}
+              <li>
+                <a href="#about" className="text-[#B8B8B8] hover:text-[#FFE500] transition-colors duration-200">
+                  About Us
+                </a>
+              </li>
+              <li>
+                <a href="#blog" className="text-[#B8B8B8] hover:text-[#FFE500] transition-colors duration-200">
+                  Blog
+                </a>
+              </li>
+              <li>
+                <a href="#careers" className="text-[#B8B8B8] hover:text-[#FFE500] transition-colors duration-200">
+                  Careers
+                </a>
+              </li>
+              <li>
+                <a href="#contact" className="text-[#B8B8B8] hover:text-[#FFE500] transition-colors duration-200">
+                  Contact
+                </a>
+              </li>
             </ul>
           </div>
 
@@ -106,16 +120,21 @@ const Footer = () => {
           <div>
             <h3 className="text-white font-bold text-lg mb-4">Legal</h3>
             <ul className="space-y-3">
-              {footerLinks.legal.map((link) => (
-                <li key={link.name}>
-                  <a
-                    href={link.href}
-                    className="text-[#B8B8B8] hover:text-[#FFE500] transition-colors duration-200"
-                  >
-                    {link.name}
-                  </a>
-                </li>
-              ))}
+              <li>
+                <a href="#privacy" className="text-[#B8B8B8] hover:text-[#FFE500] transition-colors duration-200">
+                  Privacy Policy
+                </a>
+              </li>
+              <li>
+                <a href="#terms" className="text-[#B8B8B8] hover:text-[#FFE500] transition-colors duration-200">
+                  Terms of Service
+                </a>
+              </li>
+              <li>
+                <a href="#cookies" className="text-[#B8B8B8] hover:text-[#FFE500] transition-colors duration-200">
+                  Cookie Policy
+                </a>
+              </li>
             </ul>
           </div>
         </div>
