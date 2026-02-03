@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 import "@/App.css";
 import { Toaster } from "@/components/ui/sonner";
 import Header from "@/components/Header";
@@ -12,8 +12,16 @@ import CaseStudies from "@/components/CaseStudies";
 import CommunityCTA from "@/components/CommunityCTA";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import useScrollReveal from "@/hooks/useScrollReveal";
 
 function App() {
+  useScrollReveal();
+
+  useEffect(() => {
+    // Add smooth scroll behavior
+    document.documentElement.style.scrollBehavior = 'smooth';
+  }, []);
+
   return (
     <div className="App">
       <Toaster position="top-right" />
